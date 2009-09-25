@@ -74,5 +74,6 @@ COPYRIGHT
 SEE ALSO
         HTML::Entities, HTML::Entities::Numbered,
         <http://www.w3.org/TR/REC-html40/sgml/entities.html>,
+        <http://www.w3.org/2003/entities/2007doc/overview.html>,
         <http://www.w3.org/Math/characters/>
 
