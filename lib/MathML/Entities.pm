@@ -4,7 +4,7 @@
 # All Rights Reserved.
 # Licensed under the Perl Artistic License.
 #
-# Version: 0.18
+# Version: 0.19
 
 package MathML::Entities;
 
@@ -13,7 +13,7 @@ require Exporter;
 
 our @ISA = qw(Exporter);
 our @EXPORT = qw( name2numbered name2utf8 );
-our $VERSION = '0.18';
+our $VERSION = '0.19';
 
 our %ENTITIES = (
 	'Alpha' => '&#x0391;',
@@ -2242,6 +2242,7 @@ XHTML+MathML named entities (except for the five "safe" XML named entities)
 in the argument of C<name2utf8()> are replaced by the corresponding
 utf-8 characters.
 
+=back
 =head1 AUTHOR
 
 Jacques Distler E<lt>distler@golem.ph.utexas.eduE<gt>
