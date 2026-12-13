@@ -1,21 +1,19 @@
 # MathML::Entitities
 #
-# Copyright, Jacques Distler 2005-2025.
+# Copyright, Jacques Distler 2005-2009.
 # All Rights Reserved.
 # Licensed under the Perl Artistic License.
 #
-# Version: 0.20
+# Version: 0.17
 
 package MathML::Entities;
 
-use 5.006;
 use strict;
-use warnings;
 require Exporter;
 
 our @ISA = qw(Exporter);
 our @EXPORT = qw( name2numbered name2utf8 );
-our $VERSION = '0.20';
+our $VERSION = '0.17';
 
 our %ENTITIES = (
 	'Alpha' => '&#x0391;',
@@ -1894,7 +1892,7 @@ our %ENTITIES = (
 	'NotExists' => '&#x02204;',
 	'NotGreater' => '&#x0226F;',
 	'NotGreaterEqual' => '&#x02271;',
-	'NotGreaterFullEqual' => '&#x02267;&#x00338;',
+	'NotGreaterFullEqual' => '&#x02266;&#x00338;',
 	'NotGreaterGreater' => '&#x0226B;&#x00338;',
 	'NotGreaterLess' => '&#x02279;',
 	'NotGreaterSlantEqual' => '&#x02A7E;&#x00338;',
@@ -2206,7 +2204,7 @@ MathML::Entities - Convert XHTML+MathML Named Entities to Numeric Character Refe
  # convert named HTML entities to character references:
  $numeric = name2numbered($html);    # <b>&#x000A9;</b> by me
 
- # convert named HTML entities to utf8 characters:
+ # convert named HTML entities to character references:
  $utf8 = name2utf8($html);    # utf8 
  
 =head1 DESCRIPTION
@@ -2244,15 +2242,13 @@ XHTML+MathML named entities (except for the five "safe" XML named entities)
 in the argument of C<name2utf8()> are replaced by the corresponding
 utf-8 characters.
 
-=back
-
 =head1 AUTHOR
 
 Jacques Distler E<lt>distler@golem.ph.utexas.eduE<gt>
 
 =head1 COPYRIGHT
 
-Copyright (c) 2005-2025 Jacques Distler. All rights reserved.
+Copyright (c) 2005 Jacques Distler. All rights reserved.
 
 This library is free software; you can redistribute it and/or modify
 it under the same terms as Perl itself.
